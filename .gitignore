@@ -47,3 +47,6 @@ next-env.d.ts
 
 # Local temp files
 temp/
+
+# Raw scraping artifacts (httrack output, not source)
+Clone/
